@@ -1,0 +1,1030 @@
+fileFormatVersion: 2
+guid: 651632b7bcd288147ba49ef99e2d4d77
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4875697968928913938
+    second: pipa_0
+  - first:
+      213: 8622883490661595444
+    second: pipa_1
+  - first:
+      213: 742363875391049900
+    second: pipa_2
+  - first:
+      213: 4412258568701083269
+    second: pipa_3
+  - first:
+      213: 9131346637004894321
+    second: pipa_4
+  - first:
+      213: -7825796586214702941
+    second: pipa_5
+  - first:
+      213: 5830535511492088603
+    second: pipa_6
+  - first:
+      213: -1859247827620126959
+    second: pipa_7
+  - first:
+      213: -6173380494461789409
+    second: pipa_8
+  - first:
+      213: -3853430896303917935
+    second: pipa_9
+  - first:
+      213: 8684812947935105805
+    second: pipa_10
+  - first:
+      213: 6883030007181027447
+    second: pipa_11
+  - first:
+      213: 8223419747693099067
+    second: pipa_12
+  - first:
+      213: -2723452191431656991
+    second: pipa_13
+  - first:
+      213: 576978244026164213
+    second: pipa_14
+  - first:
+      213: -1935456315818022949
+    second: pipa_15
+  - first:
+      213: 6658976005503954209
+    second: pipa_16
+  - first:
+      213: -537351046344934671
+    second: pipa_17
+  - first:
+      213: -8688757068646487214
+    second: pipa_18
+  - first:
+      213: 1803573473968977301
+    second: pipa_19
+  - first:
+      213: 1337702920117149669
+    second: pipa_20
+  - first:
+      213: -642342633436970362
+    second: pipa_21
+  - first:
+      213: 1755392704043808236
+    second: pipa_22
+  - first:
+      213: -4030138096866993609
+    second: pipa_23
+  - first:
+      213: -6036381015563813208
+    second: pipa_24
+  - first:
+      213: 2565948140043961723
+    second: pipa_25
+  - first:
+      213: -131775372901681147
+    second: pipa_26
+  - first:
+      213: 7897113116683748453
+    second: pipa_27
+  - first:
+      213: -1854850472535069999
+    second: pipa_28
+  - first:
+      213: -4351373991964563993
+    second: pipa_29
+  - first:
+      213: -1814355170309346114
+    second: pipa_30
+  - first:
+      213: -2325811130390494933
+    second: pipa_31
+  - first:
+      213: -574564110341606380
+    second: pipa_32
+  - first:
+      213: 5226124790286404895
+    second: pipa_33
+  - first:
+      213: 1790051397439493648
+    second: pipa_34
+  - first:
+      213: 2391333954687190053
+    second: pipa_35
+  - first:
+      213: -1331028523967611710
+    second: pipa_36
+  - first:
+      213: 6429454732810479279
+    second: pipa_37
+  - first:
+      213: 5784287375055790299
+    second: pipa_38
+  - first:
+      213: 5636517568471113105
+    second: pipa_39
+  - first:
+      213: -1121752377338547038
+    second: pipa_40
+  - first:
+      213: -993757057664465358
+    second: pipa_41
+  - first:
+      213: 3910933904961466837
+    second: pipa_42
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: pipa_0
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 325
+        width: 57
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21af91e5875f9a340800000000000000
+      internalID: 4875697968928913938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipa_1
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 325
+        width: 58
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 439f67849d2aaa770800000000000000
+      internalID: 8622883490661595444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipa_2
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 325
+        width: 59
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca014cee2086d4a00800000000000000
+      internalID: 742363875391049900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipa_3
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 325
+        width: 59
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58ef9948acd7b3d30800000000000000
+      internalID: 4412258568701083269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipa_4
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 325
+        width: 59
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17072abe26f09be70800000000000000
+      internalID: 9131346637004894321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipa_5
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 325
+        width: 59
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a0453ab77f256390800000000000000
+      internalID: -7825796586214702941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipa_6
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 325
+        width: 58
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1359ccf7293ae050800000000000000
+      internalID: 5830535511492088603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipa_7
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 325
+        width: 59
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11f194593ff9236e0800000000000000
+      internalID: -1859247827620126959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipa_8
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 325
+        width: 58
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1b9744f52fb35aa0800000000000000
+      internalID: -6173380494461789409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipa_9
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 325
+        width: 58
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1943a43240dd58ac0800000000000000
+      internalID: -3853430896303917935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipa_10
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 199
+        width: 85
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d03926eac57a68870800000000000000
+      internalID: 8684812947935105805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipa_12
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 199
+        width: 92
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b38fd24e0b47f1270800000000000000
+      internalID: 8223419747693099067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipa_14
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 197
+        width: 129
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f3ee4ee7a6d10800800000000000000
+      internalID: 576978244026164213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipa_16
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 199
+        width: 104
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12da9ef656f696c50800000000000000
+      internalID: 6658976005503954209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipa_17
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 199
+        width: 94
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fafce20212fa88f0800000000000000
+      internalID: -537351046344934671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipa_25
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 134
+        width: 61
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7505670d341c9320800000000000000
+      internalID: 2565948140043961723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipa_26
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 134
+        width: 59
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 508fc0c1ff6db2ef0800000000000000
+      internalID: -131775372901681147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipa_27
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 134
+        width: 59
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5644307f98e289d60800000000000000
+      internalID: 7897113116683748453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipa_28
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 134
+        width: 58
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dae419925f3246e0800000000000000
+      internalID: -1854850472535069999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipa_29
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 134
+        width: 58
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e5241ca860dc93c0800000000000000
+      internalID: -4351373991964563993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipa_30
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 134
+        width: 60
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebc6151e59d12d6e0800000000000000
+      internalID: -1814355170309346114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipa_31
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 134
+        width: 59
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b21cc6e791f09bfd0800000000000000
+      internalID: -2325811130390494933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipa_32
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 134
+        width: 60
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 414766e5cfcb608f0800000000000000
+      internalID: -574564110341606380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipa_33
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 25
+        width: 57
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1d42ecbecce68840800000000000000
+      internalID: 5226124790286404895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipa_34
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 23
+        width: 50
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 016921a034a87d810800000000000000
+      internalID: 1790051397439493648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipa_35
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 25
+        width: 52
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 524c57cdf89bf2120800000000000000
+      internalID: 2391333954687190053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipa_36
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 25
+        width: 59
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cc7ffa0c9c378de0800000000000000
+      internalID: -1331028523967611710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipa_37
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 26
+        width: 51
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa66f98c3030a3950800000000000000
+      internalID: 6429454732810479279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipa_38
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 22
+        width: 49
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd02afc98bae54050800000000000000
+      internalID: 5784287375055790299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipa_39
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 22
+        width: 47
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19d18fe6ddee83e40800000000000000
+      internalID: 5636517568471113105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipa_40
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 22
+        width: 48
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a439c6f72cbe60f0800000000000000
+      internalID: -1121752377338547038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipa_41
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 27
+        width: 57
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2364fd0a8377532f0800000000000000
+      internalID: -993757057664465358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipa_42
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 29
+        width: 58
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d172416aad664630800000000000000
+      internalID: 3910933904961466837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 2e3a8e0f9181c5348b8c74ee77a7b5a2
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      pipa_0: 4875697968928913938
+      pipa_1: 8622883490661595444
+      pipa_10: 8684812947935105805
+      pipa_11: 6883030007181027447
+      pipa_12: 8223419747693099067
+      pipa_13: -2723452191431656991
+      pipa_14: 576978244026164213
+      pipa_15: -1935456315818022949
+      pipa_16: 6658976005503954209
+      pipa_17: -537351046344934671
+      pipa_18: -8688757068646487214
+      pipa_19: 1803573473968977301
+      pipa_2: 742363875391049900
+      pipa_20: 1337702920117149669
+      pipa_21: -642342633436970362
+      pipa_22: 1755392704043808236
+      pipa_23: -4030138096866993609
+      pipa_24: -6036381015563813208
+      pipa_25: 2565948140043961723
+      pipa_26: -131775372901681147
+      pipa_27: 7897113116683748453
+      pipa_28: -1854850472535069999
+      pipa_29: -4351373991964563993
+      pipa_3: 4412258568701083269
+      pipa_30: -1814355170309346114
+      pipa_31: -2325811130390494933
+      pipa_32: -574564110341606380
+      pipa_33: 5226124790286404895
+      pipa_34: 1790051397439493648
+      pipa_35: 2391333954687190053
+      pipa_36: -1331028523967611710
+      pipa_37: 6429454732810479279
+      pipa_38: 5784287375055790299
+      pipa_39: 5636517568471113105
+      pipa_4: 9131346637004894321
+      pipa_40: -1121752377338547038
+      pipa_41: -993757057664465358
+      pipa_42: 3910933904961466837
+      pipa_5: -7825796586214702941
+      pipa_6: 5830535511492088603
+      pipa_7: -1859247827620126959
+      pipa_8: -6173380494461789409
+      pipa_9: -3853430896303917935
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

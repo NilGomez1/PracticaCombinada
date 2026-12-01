@@ -1,0 +1,26 @@
+[
+  {
+    "id": "b39af3ab-41c5-4d21-a099-91a4ba4b3ebf",
+    "title": "Crea un plano llamado Suelo y un cubo llamado Jugador en...",
+    "updatedAt": "2026-11-24T19:18:00.5667352+01:00",
+    "isFavorite": false,
+    "hasActivePlan": false,
+    "lastExecutionState": 0
+  },
+  {
+    "id": "3fbf88e1-61f9-4876-b42a-b66a0a467799",
+    "title": "Scene Content Inspection and Analysis",
+    "updatedAt": "2026-11-24T19:20:54.6602128+01:00",
+    "isFavorite": false,
+    "hasActivePlan": false,
+    "lastExecutionState": 0
+  },
+  {
+    "id": "164d1a0a-374b-4420-9a56-4a27288686b9",
+    "title": "Crear Cubo en Unity",
+    "updatedAt": "2026-11-24T19:24:15.3254453+01:00",
+    "isFavorite": false,
+    "hasActivePlan": false,
+    "lastExecutionState": 0
+  }
+]

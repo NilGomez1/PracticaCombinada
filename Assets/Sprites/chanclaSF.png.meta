@@ -1,0 +1,886 @@
+fileFormatVersion: 2
+guid: 96b60c5babf65e2498700fe43da7034d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 9066304325732772222
+    second: chanclaSF_0
+  - first:
+      213: 1994856211675117632
+    second: chanclaSF_1
+  - first:
+      213: 5053916872408275801
+    second: chanclaSF_2
+  - first:
+      213: 8698005668359203034
+    second: chanclaSF_3
+  - first:
+      213: -2548478891218731933
+    second: chanclaSF_4
+  - first:
+      213: -3132704590242628804
+    second: chanclaSF_5
+  - first:
+      213: -2748280479485014206
+    second: chanclaSF_6
+  - first:
+      213: 2181956156414856738
+    second: chanclaSF_7
+  - first:
+      213: -7715779377413581650
+    second: chanclaSF_8
+  - first:
+      213: -5459394957222806184
+    second: chanclaSF_9
+  - first:
+      213: 8730857071120953109
+    second: chanclaSF_10
+  - first:
+      213: 4291908356099658296
+    second: chanclaSF_11
+  - first:
+      213: -3659775001767264193
+    second: chanclaSF_12
+  - first:
+      213: 1881795623521934116
+    second: chanclaSF_13
+  - first:
+      213: -86285532736038503
+    second: chanclaSF_14
+  - first:
+      213: -4754350580917942479
+    second: chanclaSF_15
+  - first:
+      213: -5410610166203593183
+    second: chanclaSF_16
+  - first:
+      213: -2361925378187388447
+    second: chanclaSF_17
+  - first:
+      213: 8495751521215179251
+    second: chanclaSF_18
+  - first:
+      213: -1637203983508519157
+    second: chanclaSF_19
+  - first:
+      213: -1866509793816159656
+    second: chanclaSF_20
+  - first:
+      213: -2825430822803125894
+    second: chanclaSF_21
+  - first:
+      213: -548376216639285233
+    second: chanclaSF_22
+  - first:
+      213: -5792633261162332735
+    second: chanclaSF_23
+  - first:
+      213: 5753577682063204648
+    second: chanclaSF_24
+  - first:
+      213: 8340120467693964905
+    second: chanclaSF_25
+  - first:
+      213: -1314724565855196691
+    second: chanclaSF_26
+  - first:
+      213: -3741965058754050035
+    second: chanclaSF_27
+  - first:
+      213: -4719329994090248914
+    second: chanclaSF_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: chanclaSF_0
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 277
+        width: 68
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e79a3e8bfbbf1dd70800000000000000
+      internalID: 9066304325732772222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chanclaSF_1
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 271
+        width: 56
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04870e2c7272fab10800000000000000
+      internalID: 1994856211675117632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chanclaSF_2
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 269
+        width: 54
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95b9f306e9e132640800000000000000
+      internalID: 5053916872408275801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chanclaSF_3
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 266
+        width: 30
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad862e4421685b870800000000000000
+      internalID: 8698005668359203034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chanclaSF_4
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 268
+        width: 53
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36c735b63fbf1acd0800000000000000
+      internalID: -2548478891218731933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chanclaSF_5
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 269
+        width: 53
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3b3a50e5c56684d0800000000000000
+      internalID: -3132704590242628804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chanclaSF_6
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 269
+        width: 53
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24fc72507752cd9d0800000000000000
+      internalID: -2748280479485014206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chanclaSF_7
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 275
+        width: 55
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22e8592509dd74e10800000000000000
+      internalID: 2181956156414856738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chanclaSF_8
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 183
+        width: 52
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea49af3498b0ce490800000000000000
+      internalID: -7715779377413581650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chanclaSF_9
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 183
+        width: 38
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85dfc2626355c34b0800000000000000
+      internalID: -5459394957222806184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chanclaSF_10
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 182
+        width: 30
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51f2fd48f3c3a2970800000000000000
+      internalID: 8730857071120953109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chanclaSF_11
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 182
+        width: 30
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 832d9dd09ebef8b30800000000000000
+      internalID: 4291908356099658296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chanclaSF_12
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 182
+        width: 29
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f30cec5b60ed53dc0800000000000000
+      internalID: -3659775001767264193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chanclaSF_13
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 182
+        width: 28
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42bd8ef362b7d1a10800000000000000
+      internalID: 1881795623521934116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chanclaSF_14
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 182
+        width: 31
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9995300e3c37dcef0800000000000000
+      internalID: -86285532736038503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chanclaSF_15
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 182
+        width: 28
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 137c6b61657250eb0800000000000000
+      internalID: -4754350580917942479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chanclaSF_16
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 182
+        width: 29
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12e415178b6a9e4b0800000000000000
+      internalID: -5410610166203593183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chanclaSF_17
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 94
+        width: 57
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e9192fe161c83fd0800000000000000
+      internalID: -2361925378187388447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chanclaSF_18
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 96
+        width: 48
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f9e3020ff8f6e570800000000000000
+      internalID: 8495751521215179251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chanclaSF_19
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 104
+        width: 56
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b07ce1ab6ab7749e0800000000000000
+      internalID: -1637203983508519157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chanclaSF_20
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 94
+        width: 58
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85adcc15b33d816e0800000000000000
+      internalID: -1866509793816159656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chanclaSF_21
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 95
+        width: 57
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a79416de2ad0ac8d0800000000000000
+      internalID: -2825430822803125894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chanclaSF_22
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 100
+        width: 57
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0851f38cb6c368f0800000000000000
+      internalID: -548376216639285233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chanclaSF_23
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 97
+        width: 47
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cd7e4a5dbe6c9fa0800000000000000
+      internalID: -5792633261162332735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chanclaSF_24
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 98
+        width: 47
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8212ef60b60d8df40800000000000000
+      internalID: 5753577682063204648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chanclaSF_25
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 102
+        width: 58
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96e0dd4a06f0eb370800000000000000
+      internalID: 8340120467693964905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chanclaSF_26
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 13
+        width: 46
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de9a8ba19f821cde0800000000000000
+      internalID: -1314724565855196691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chanclaSF_27
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 17
+        width: 53
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d088a07da9ed11cc0800000000000000
+      internalID: -3741965058754050035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chanclaSF_28
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 19
+        width: 57
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e25876cdf52918eb0800000000000000
+      internalID: -4719329994090248914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      chanclaSF_0: 9066304325732772222
+      chanclaSF_1: 1994856211675117632
+      chanclaSF_10: 8730857071120953109
+      chanclaSF_11: 4291908356099658296
+      chanclaSF_12: -3659775001767264193
+      chanclaSF_13: 1881795623521934116
+      chanclaSF_14: -86285532736038503
+      chanclaSF_15: -4754350580917942479
+      chanclaSF_16: -5410610166203593183
+      chanclaSF_17: -2361925378187388447
+      chanclaSF_18: 8495751521215179251
+      chanclaSF_19: -1637203983508519157
+      chanclaSF_2: 5053916872408275801
+      chanclaSF_20: -1866509793816159656
+      chanclaSF_21: -2825430822803125894
+      chanclaSF_22: -548376216639285233
+      chanclaSF_23: -5792633261162332735
+      chanclaSF_24: 5753577682063204648
+      chanclaSF_25: 8340120467693964905
+      chanclaSF_26: -1314724565855196691
+      chanclaSF_27: -3741965058754050035
+      chanclaSF_28: -4719329994090248914
+      chanclaSF_3: 8698005668359203034
+      chanclaSF_4: -2548478891218731933
+      chanclaSF_5: -3132704590242628804
+      chanclaSF_6: -2748280479485014206
+      chanclaSF_7: 2181956156414856738
+      chanclaSF_8: -7715779377413581650
+      chanclaSF_9: -5459394957222806184
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

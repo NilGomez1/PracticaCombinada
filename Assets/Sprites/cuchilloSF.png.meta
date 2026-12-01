@@ -1,0 +1,1354 @@
+fileFormatVersion: 2
+guid: 79c0f8a0435eccf4c9b8d69c6a79642f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5142415121989669724
+    second: cuchilloSF_0
+  - first:
+      213: 2735540093707562404
+    second: cuchilloSF_1
+  - first:
+      213: -2146304242592334391
+    second: cuchilloSF_2
+  - first:
+      213: -3652058938074347587
+    second: cuchilloSF_3
+  - first:
+      213: 6806578194073884025
+    second: cuchilloSF_4
+  - first:
+      213: -3276411276705713890
+    second: cuchilloSF_5
+  - first:
+      213: -8164822392112608269
+    second: cuchilloSF_6
+  - first:
+      213: 6109994415336515330
+    second: cuchilloSF_7
+  - first:
+      213: 9162157326850472915
+    second: cuchilloSF_8
+  - first:
+      213: -8448572293634379617
+    second: cuchilloSF_9
+  - first:
+      213: -2045777548075489186
+    second: cuchilloSF_10
+  - first:
+      213: -4135285037053363005
+    second: cuchilloSF_11
+  - first:
+      213: -2521503793636747846
+    second: cuchilloSF_12
+  - first:
+      213: -2670584342151851876
+    second: cuchilloSF_13
+  - first:
+      213: -6005377887757227457
+    second: cuchilloSF_14
+  - first:
+      213: -4147630139803052802
+    second: cuchilloSF_15
+  - first:
+      213: 8635059677870335437
+    second: cuchilloSF_16
+  - first:
+      213: -2009131088222708414
+    second: cuchilloSF_17
+  - first:
+      213: 7027081687181992466
+    second: cuchilloSF_18
+  - first:
+      213: 797708363180904147
+    second: cuchilloSF_19
+  - first:
+      213: 2864631112025075978
+    second: cuchilloSF_20
+  - first:
+      213: -6934427834113161208
+    second: cuchilloSF_21
+  - first:
+      213: -3465312791231780700
+    second: cuchilloSF_22
+  - first:
+      213: -3700927094598402336
+    second: cuchilloSF_23
+  - first:
+      213: -1241625267979530450
+    second: cuchilloSF_24
+  - first:
+      213: 5407658018311814640
+    second: cuchilloSF_25
+  - first:
+      213: -2860648336949845873
+    second: cuchilloSF_26
+  - first:
+      213: 890971315783052240
+    second: cuchilloSF_27
+  - first:
+      213: -1517228501506314717
+    second: cuchilloSF_28
+  - first:
+      213: 3076924555654144128
+    second: cuchilloSF_29
+  - first:
+      213: -9079279233055650424
+    second: cuchilloSF_30
+  - first:
+      213: -4001200777384818573
+    second: cuchilloSF_31
+  - first:
+      213: -6339516146958924851
+    second: cuchilloSF_32
+  - first:
+      213: -3120114049230550161
+    second: cuchilloSF_33
+  - first:
+      213: 8767617336477090045
+    second: cuchilloSF_34
+  - first:
+      213: 3724690248595732625
+    second: cuchilloSF_35
+  - first:
+      213: -4056552198484442019
+    second: cuchilloSF_36
+  - first:
+      213: -7248944897704298356
+    second: cuchilloSF_37
+  - first:
+      213: -8042224523278842093
+    second: cuchilloSF_38
+  - first:
+      213: -3433421080480777941
+    second: cuchilloSF_39
+  - first:
+      213: -6263851568940021492
+    second: cuchilloSF_40
+  - first:
+      213: -3886024593424154678
+    second: cuchilloSF_41
+  - first:
+      213: 3391952315612894033
+    second: cuchilloSF_42
+  - first:
+      213: 2712898042644016054
+    second: cuchilloSF_43
+  - first:
+      213: 270096270781991515
+    second: cuchilloSF_44
+  - first:
+      213: -5161736289446838781
+    second: cuchilloSF_45
+  - first:
+      213: 3770359642680068940
+    second: cuchilloSF_46
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: cuchilloSF_0
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 299
+        width: 71
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c539ac9ce478d5740800000000000000
+      internalID: 5142415121989669724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cuchilloSF_1
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 299
+        width: 71
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ad2742c83796f520800000000000000
+      internalID: 2735540093707562404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cuchilloSF_2
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 300
+        width: 70
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cdbe58b9abc632e0800000000000000
+      internalID: -2146304242592334391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cuchilloSF_3
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 299
+        width: 70
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db7c949ceb7415dc0800000000000000
+      internalID: -3652058938074347587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cuchilloSF_4
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 300
+        width: 71
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97591b10ec2d57e50800000000000000
+      internalID: 6806578194073884025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cuchilloSF_5
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 300
+        width: 69
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e113fd19d49d782d0800000000000000
+      internalID: -3276411276705713890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cuchilloSF_6
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 299
+        width: 71
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fb09ff1b49b0be80800000000000000
+      internalID: -8164822392112608269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cuchilloSF_7
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 300
+        width: 70
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 207e0c17c8f0bc450800000000000000
+      internalID: 6109994415336515330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cuchilloSF_8
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 299
+        width: 67
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3db3a2bab85862f70800000000000000
+      internalID: 9162157326850472915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cuchilloSF_9
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 206
+        width: 19
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9037bae244a0ca80800000000000000
+      internalID: -8448572293634379617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cuchilloSF_10
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 206
+        width: 19
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e58ad75b820fb93e0800000000000000
+      internalID: -2045777548075489186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cuchilloSF_11
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 206
+        width: 19
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cc32712b248c96c0800000000000000
+      internalID: -4135285037053363005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cuchilloSF_12
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 206
+        width: 18
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab55b70c8a1d10dd0800000000000000
+      internalID: -2521503793636747846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cuchilloSF_13
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 206
+        width: 19
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c90915fa0bd20fad0800000000000000
+      internalID: -2670584342151851876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cuchilloSF_14
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 206
+        width: 19
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3aae3201ac98aca0800000000000000
+      internalID: -6005377887757227457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cuchilloSF_15
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 206
+        width: 18
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef4d559ec58a076c0800000000000000
+      internalID: -4147630139803052802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cuchilloSF_16
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 206
+        width: 19
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc5a2c9c605e5d770800000000000000
+      internalID: 8635059677870335437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cuchilloSF_17
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 205
+        width: 19
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24d9a4b8be12e14e0800000000000000
+      internalID: -2009131088222708414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cuchilloSF_18
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 160
+        width: 67
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 212a22c3095358160800000000000000
+      internalID: 7027081687181992466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cuchilloSF_19
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 160
+        width: 67
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3de81c5a787021b00800000000000000
+      internalID: 797708363180904147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cuchilloSF_20
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 153
+        width: 68
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0179c4a1d631c720800000000000000
+      internalID: 2864631112025075978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cuchilloSF_21
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 160
+        width: 67
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8088a1300a6f3cf90800000000000000
+      internalID: -6934427834113161208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cuchilloSF_22
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 160
+        width: 67
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a8230b506cb8efc0800000000000000
+      internalID: -3465312791231780700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cuchilloSF_23
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 141
+        width: 70
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0eef7d27a6aa3acc0800000000000000
+      internalID: -3700927094598402336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cuchilloSF_24
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 149
+        width: 69
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2f4eeda56cd4cee0800000000000000
+      internalID: -1241625267979530450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cuchilloSF_25
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 144
+        width: 59
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fdb440115cdb0b40800000000000000
+      internalID: 5407658018311814640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cuchilloSF_26
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 151
+        width: 37
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f80eac07e7fec48d0800000000000000
+      internalID: -2860648336949845873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cuchilloSF_27
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 73
+        width: 55
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dbaf4ee0bd5d5c00800000000000000
+      internalID: 890971315783052240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cuchilloSF_28
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 69
+        width: 40
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32e2e9c67b8b1fae0800000000000000
+      internalID: -1517228501506314717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cuchilloSF_29
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 79
+        width: 61
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0802174c49e63ba20800000000000000
+      internalID: 3076924555654144128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cuchilloSF_30
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 69
+        width: 40
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88d032144abeff180800000000000000
+      internalID: -9079279233055650424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cuchilloSF_31
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 79
+        width: 53
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37806fc9711e878c0800000000000000
+      internalID: -4001200777384818573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cuchilloSF_32
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 88
+        width: 72
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc309ac07a38508a0800000000000000
+      internalID: -6339516146958924851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cuchilloSF_33
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 110
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6b48e4adc023b4d0800000000000000
+      internalID: -3120114049230550161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cuchilloSF_34
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 89
+        width: 65
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df00643c385dca970800000000000000
+      internalID: 8767617336477090045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cuchilloSF_35
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 81
+        width: 59
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 198f8edfb02c0b330800000000000000
+      internalID: 3724690248595732625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cuchilloSF_36
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 90
+        width: 69
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d54418c944b34b7c0800000000000000
+      internalID: -4056552198484442019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cuchilloSF_37
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 70
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8874f7a503966b90800000000000000
+      internalID: -7248944897704298356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cuchilloSF_38
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 22
+        width: 70
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3178706d767446090800000000000000
+      internalID: -8042224523278842093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cuchilloSF_39
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 10
+        width: 62
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b29fa95e7b90a50d0800000000000000
+      internalID: -3433421080480777941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cuchilloSF_40
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 7
+        width: 51
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c098e837f245219a0800000000000000
+      internalID: -6263851568940021492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cuchilloSF_41
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 9
+        width: 56
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acf7588a831121ac0800000000000000
+      internalID: -3886024593424154678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cuchilloSF_42
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 20
+        width: 71
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1539b23e8a2a21f20800000000000000
+      internalID: 3391952315612894033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cuchilloSF_43
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 16
+        width: 70
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bb26af656626a520800000000000000
+      internalID: 2712898042644016054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cuchilloSF_44
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 20
+        width: 72
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5a4e1390239fb300800000000000000
+      internalID: 270096270781991515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cuchilloSF_45
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 17
+        width: 70
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30e374b5134dd58b0800000000000000
+      internalID: -5161736289446838781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cuchilloSF_46
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 21
+        width: 68
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4b0a696e12035430800000000000000
+      internalID: 3770359642680068940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      cuchilloSF_0: 5142415121989669724
+      cuchilloSF_1: 2735540093707562404
+      cuchilloSF_10: -2045777548075489186
+      cuchilloSF_11: -4135285037053363005
+      cuchilloSF_12: -2521503793636747846
+      cuchilloSF_13: -2670584342151851876
+      cuchilloSF_14: -6005377887757227457
+      cuchilloSF_15: -4147630139803052802
+      cuchilloSF_16: 8635059677870335437
+      cuchilloSF_17: -2009131088222708414
+      cuchilloSF_18: 7027081687181992466
+      cuchilloSF_19: 797708363180904147
+      cuchilloSF_2: -2146304242592334391
+      cuchilloSF_20: 2864631112025075978
+      cuchilloSF_21: -6934427834113161208
+      cuchilloSF_22: -3465312791231780700
+      cuchilloSF_23: -3700927094598402336
+      cuchilloSF_24: -1241625267979530450
+      cuchilloSF_25: 5407658018311814640
+      cuchilloSF_26: -2860648336949845873
+      cuchilloSF_27: 890971315783052240
+      cuchilloSF_28: -1517228501506314717
+      cuchilloSF_29: 3076924555654144128
+      cuchilloSF_3: -3652058938074347587
+      cuchilloSF_30: -9079279233055650424
+      cuchilloSF_31: -4001200777384818573
+      cuchilloSF_32: -6339516146958924851
+      cuchilloSF_33: -3120114049230550161
+      cuchilloSF_34: 8767617336477090045
+      cuchilloSF_35: 3724690248595732625
+      cuchilloSF_36: -4056552198484442019
+      cuchilloSF_37: -7248944897704298356
+      cuchilloSF_38: -8042224523278842093
+      cuchilloSF_39: -3433421080480777941
+      cuchilloSF_4: 6806578194073884025
+      cuchilloSF_40: -6263851568940021492
+      cuchilloSF_41: -3886024593424154678
+      cuchilloSF_42: 3391952315612894033
+      cuchilloSF_43: 2712898042644016054
+      cuchilloSF_44: 270096270781991515
+      cuchilloSF_45: -5161736289446838781
+      cuchilloSF_46: 3770359642680068940
+      cuchilloSF_5: -3276411276705713890
+      cuchilloSF_6: -8164822392112608269
+      cuchilloSF_7: 6109994415336515330
+      cuchilloSF_8: 9162157326850472915
+      cuchilloSF_9: -8448572293634379617
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

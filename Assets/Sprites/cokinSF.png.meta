@@ -1,0 +1,1328 @@
+fileFormatVersion: 2
+guid: 893ed9a9a98388049b6e3708d6063826
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4429837825032104980
+    second: cokinSF_0
+  - first:
+      213: 433490928623044316
+    second: cokinSF_1
+  - first:
+      213: -248453777136115132
+    second: cokinSF_2
+  - first:
+      213: -2814858779261919091
+    second: cokinSF_3
+  - first:
+      213: -8594909612452195927
+    second: cokinSF_4
+  - first:
+      213: 6673589249483458165
+    second: cokinSF_5
+  - first:
+      213: -5232682411388179164
+    second: cokinSF_6
+  - first:
+      213: 5425039586400071817
+    second: cokinSF_7
+  - first:
+      213: -1361573311485074024
+    second: cokinSF_8
+  - first:
+      213: 6406808631857367755
+    second: cokinSF_9
+  - first:
+      213: 1662769284085558509
+    second: cokinSF_10
+  - first:
+      213: 6498374972372743750
+    second: cokinSF_11
+  - first:
+      213: 5291318856849768620
+    second: cokinSF_12
+  - first:
+      213: 260876577675145397
+    second: cokinSF_13
+  - first:
+      213: -4322251986534864675
+    second: cokinSF_14
+  - first:
+      213: -9168067582875431200
+    second: cokinSF_15
+  - first:
+      213: 6661006316235804215
+    second: cokinSF_16
+  - first:
+      213: -2640429948042830418
+    second: cokinSF_17
+  - first:
+      213: -8752407913812154436
+    second: cokinSF_18
+  - first:
+      213: -3413163889391431824
+    second: cokinSF_19
+  - first:
+      213: -1137531191008486657
+    second: cokinSF_20
+  - first:
+      213: -3334531435619030483
+    second: cokinSF_21
+  - first:
+      213: 8386951233627828981
+    second: cokinSF_22
+  - first:
+      213: -6624566607639652824
+    second: cokinSF_23
+  - first:
+      213: -3844286589887391845
+    second: cokinSF_24
+  - first:
+      213: 8641056620047150343
+    second: cokinSF_25
+  - first:
+      213: 4873656531398327356
+    second: cokinSF_26
+  - first:
+      213: 4133852202207893002
+    second: cokinSF_27
+  - first:
+      213: 6832045761682021730
+    second: cokinSF_28
+  - first:
+      213: 3462867394822106149
+    second: cokinSF_29
+  - first:
+      213: 1358194678945911749
+    second: cokinSF_30
+  - first:
+      213: -8419986802806917845
+    second: cokinSF_31
+  - first:
+      213: 1448940754509121196
+    second: cokinSF_32
+  - first:
+      213: -4119754495308715723
+    second: cokinSF_33
+  - first:
+      213: 9065434054245588086
+    second: cokinSF_34
+  - first:
+      213: -8849765603403163014
+    second: cokinSF_35
+  - first:
+      213: -5656012754863110034
+    second: cokinSF_36
+  - first:
+      213: 835535559357822531
+    second: cokinSF_37
+  - first:
+      213: -6403427993434588522
+    second: cokinSF_38
+  - first:
+      213: 9015986888383342152
+    second: cokinSF_39
+  - first:
+      213: -4977912410584534986
+    second: cokinSF_40
+  - first:
+      213: -5616680795370907951
+    second: cokinSF_41
+  - first:
+      213: 853252028429578992
+    second: cokinSF_42
+  - first:
+      213: 6663570716620360015
+    second: cokinSF_43
+  - first:
+      213: 7443594962235712191
+    second: cokinSF_44
+  - first:
+      213: -5129079838106971445
+    second: cokinSF_45
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: cokinSF_0
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 289
+        width: 75
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce35f5ae7fd0682c0800000000000000
+      internalID: -4429837825032104980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cokinSF_1
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 289
+        width: 74
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd64eede3b1140600800000000000000
+      internalID: 433490928623044316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cokinSF_2
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 289
+        width: 71
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 442a2b62b905d8cf0800000000000000
+      internalID: -248453777136115132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cokinSF_3
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 289
+        width: 70
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d802431aadc9fe8d0800000000000000
+      internalID: -2814858779261919091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cokinSF_4
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 288
+        width: 71
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a15239ce3fb8b880800000000000000
+      internalID: -8594909612452195927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cokinSF_5
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 288
+        width: 70
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 576c350701a5d9c50800000000000000
+      internalID: 6673589249483458165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cokinSF_6
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 288
+        width: 70
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42de5ce1217c167b0800000000000000
+      internalID: -5232682411388179164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cokinSF_7
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 278
+        width: 46
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 980fecfb2cc994b40800000000000000
+      internalID: 5425039586400071817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cokinSF_8
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 278
+        width: 47
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 895a7418948ba1de0800000000000000
+      internalID: -1361573311485074024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cokinSF_9
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 208
+        width: 44
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcac3c5818e89e850800000000000000
+      internalID: 6406808631857367755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cokinSF_10
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 207
+        width: 48
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: deca959aad7531710800000000000000
+      internalID: 1662769284085558509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cokinSF_11
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 210
+        width: 67
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 646f0958b9dde2a50800000000000000
+      internalID: 6498374972372743750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cokinSF_12
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 210
+        width: 68
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca04bd7377a8e6940800000000000000
+      internalID: 5291318856849768620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cokinSF_13
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 210
+        width: 69
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b0fb8e7dd1de9300800000000000000
+      internalID: 260876577675145397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cokinSF_14
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 209
+        width: 69
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd8ecd0f7b64404c0800000000000000
+      internalID: -4322251986534864675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cokinSF_15
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 210
+        width: 68
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ee8fed9b1b74c080800000000000000
+      internalID: -9168067582875431200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cokinSF_16
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 210
+        width: 68
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73e4eddf3f5a07c50800000000000000
+      internalID: 6661006316235804215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cokinSF_17
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 211
+        width: 66
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ead9a9ca3fe4b5bd0800000000000000
+      internalID: -2640429948042830418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cokinSF_18
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 151
+        width: 70
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb7a8e7ef53398680800000000000000
+      internalID: -8752407913812154436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cokinSF_19
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 150
+        width: 69
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07f02acb68102a0d0800000000000000
+      internalID: -3413163889391431824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cokinSF_20
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 144
+        width: 67
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffa130f986da630f0800000000000000
+      internalID: -1137531191008486657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cokinSF_21
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 144
+        width: 68
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2aed8f835d59b1d0800000000000000
+      internalID: -3334531435619030483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cokinSF_22
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 144
+        width: 68
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f239e406bf646470800000000000000
+      internalID: 8386951233627828981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cokinSF_23
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 144
+        width: 68
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82659b0d4cfc014a0800000000000000
+      internalID: -6624566607639652824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cokinSF_24
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 144
+        width: 68
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b97d6f2e6b956aac0800000000000000
+      internalID: -3844286589887391845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cokinSF_25
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 144
+        width: 68
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70da2f1b6333be770800000000000000
+      internalID: 8641056620047150343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cokinSF_26
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 145
+        width: 66
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3c72472bc4b2a340800000000000000
+      internalID: 4873656531398327356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cokinSF_27
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 82
+        width: 68
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0651920da46e5930800000000000000
+      internalID: 4133852202207893002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cokinSF_28
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 85
+        width: 68
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26d154a2c6d40de50800000000000000
+      internalID: 6832045761682021730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cokinSF_29
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 92
+        width: 68
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52c67ac6c839e0030800000000000000
+      internalID: 3462867394822106149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cokinSF_30
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 87
+        width: 61
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c3956e4dd649d210800000000000000
+      internalID: 1358194678945911749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cokinSF_31
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 86
+        width: 60
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2577352d92362b80800000000000000
+      internalID: -8419986802806917845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cokinSF_32
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 82
+        width: 63
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca64a1d70fbab1410800000000000000
+      internalID: 1448940754509121196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cokinSF_33
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 84
+        width: 39
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5392e492d11b3d6c0800000000000000
+      internalID: -4119754495308715723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cokinSF_34
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 86
+        width: 20
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67c990add34eecd70800000000000000
+      internalID: 9065434054245588086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cokinSF_35
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 78
+        width: 44
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7a1faf52115f2580800000000000000
+      internalID: -8849765603403163014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cokinSF_36
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 76
+        width: 64
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e684e45cd5ec181b0800000000000000
+      internalID: -5656012754863110034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cokinSF_37
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 12
+        width: 69
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 346fab41a2b689b00800000000000000
+      internalID: 835535559357822531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cokinSF_38
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 12
+        width: 69
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69af982ba247227a0800000000000000
+      internalID: -6403427993434588522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cokinSF_39
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 12
+        width: 68
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8462ba56e483f1d70800000000000000
+      internalID: 9015986888383342152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cokinSF_40
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 13
+        width: 68
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 630b9146907eaeab0800000000000000
+      internalID: -4977912410584534986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cokinSF_41
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 13
+        width: 64
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d69827339a8d02b0800000000000000
+      internalID: -5616680795370907951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cokinSF_42
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 14
+        width: 67
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f23d6af23c57db00800000000000000
+      internalID: 853252028429578992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cokinSF_43
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 10
+        width: 63
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f490adbf242c97c50800000000000000
+      internalID: 6663570716620360015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cokinSF_44
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 8
+        width: 63
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb262f72e26fc4760800000000000000
+      internalID: 7443594962235712191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cokinSF_45
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 7
+        width: 64
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc21401ff09d1d8b0800000000000000
+      internalID: -5129079838106971445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      cokinSF_0: -4429837825032104980
+      cokinSF_1: 433490928623044316
+      cokinSF_10: 1662769284085558509
+      cokinSF_11: 6498374972372743750
+      cokinSF_12: 5291318856849768620
+      cokinSF_13: 260876577675145397
+      cokinSF_14: -4322251986534864675
+      cokinSF_15: -9168067582875431200
+      cokinSF_16: 6661006316235804215
+      cokinSF_17: -2640429948042830418
+      cokinSF_18: -8752407913812154436
+      cokinSF_19: -3413163889391431824
+      cokinSF_2: -248453777136115132
+      cokinSF_20: -1137531191008486657
+      cokinSF_21: -3334531435619030483
+      cokinSF_22: 8386951233627828981
+      cokinSF_23: -6624566607639652824
+      cokinSF_24: -3844286589887391845
+      cokinSF_25: 8641056620047150343
+      cokinSF_26: 4873656531398327356
+      cokinSF_27: 4133852202207893002
+      cokinSF_28: 6832045761682021730
+      cokinSF_29: 3462867394822106149
+      cokinSF_3: -2814858779261919091
+      cokinSF_30: 1358194678945911749
+      cokinSF_31: -8419986802806917845
+      cokinSF_32: 1448940754509121196
+      cokinSF_33: -4119754495308715723
+      cokinSF_34: 9065434054245588086
+      cokinSF_35: -8849765603403163014
+      cokinSF_36: -5656012754863110034
+      cokinSF_37: 835535559357822531
+      cokinSF_38: -6403427993434588522
+      cokinSF_39: 9015986888383342152
+      cokinSF_4: -8594909612452195927
+      cokinSF_40: -4977912410584534986
+      cokinSF_41: -5616680795370907951
+      cokinSF_42: 853252028429578992
+      cokinSF_43: 6663570716620360015
+      cokinSF_44: 7443594962235712191
+      cokinSF_45: -5129079838106971445
+      cokinSF_5: 6673589249483458165
+      cokinSF_6: -5232682411388179164
+      cokinSF_7: 5425039586400071817
+      cokinSF_8: -1361573311485074024
+      cokinSF_9: 6406808631857367755
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
